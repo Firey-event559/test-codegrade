@@ -1,0 +1,47 @@
+Overview
+This program manages Users.
+
+The class User describes a user of a system and has the properties Name, Password, Role, and IsActive. You will need to complete one method in this class.
+
+The class UserManagement is used to manage Users. You will need to complete all methods in this class.
+
+Assignment
+class User
+Method DeactivateUser
+Update this method which returns nothing and takes in a function which:
+
+takes in a User
+returns nothing. If IsActive is true, you should set it to false and apply this function to the current object (so call the function and send this User). Otherwise, do nothing.
+class UserManagement
+Method GetEmailGenerator
+Update this method which
+
+takes in
+a function named nameFormatterthat takes in a string and returns a string
+returns
+a function that takes in a string (the name) and returns a string (the generated email)
+The returned function should generate an email address by calling the nameFormatter function with the given name and adding @company.com.
+
+Method GetActiveUserNames
+Return a list of the Names of the Users whose IsActive property is true. The result should be ordered alphabetically.
+
+Method GetUniqueNames
+Return a list of unique Names from two User lists, usersA and usersB (so the list should contain no duplicates). The result should be sorted in descending alphabetical order.
+
+Method GroupByRole
+Print an overview of the User Names grouped by their Role like the example below.
+
+Role: Admin
+Alice
+Charlie
+Iris
+
+Role: Guest
+Bob
+Eve
+Hank
+
+Role: User
+Diana
+Frank
+Grace

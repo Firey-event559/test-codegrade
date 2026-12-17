@@ -1,0 +1,26 @@
+This assignment is about getting information about a playlist. In this playlist, songs have a next and a previous song, and you'll loop through the recursively to get the required information.
+
+Important
+You'll need to solve this assignment using recursion. You must use recursion in each method and the recursive call(s) must occur within that method.
+
+Overview
+These classes are already complete:
+
+class Song: each song has a Titel, Artist and DurationInSeconds. Additionally, each Song has a Previous and Next Song, creating a doubly linked list.
+class PlaylistFactory: given a list of Songs, it creates a playlist by setting each song's Next to the next song in the list, and each song's Prev to the previous in the list. It then returns the first song of the list.
+Assignment
+Complete the following methods.
+
+For all methods you should take into account the following:
+
+the last song in the playlists loops back to the first song. To prevent an infinite loop, you can use the given list visited to keep track of songs you've already visited.
+Songs that are null.
+private static int GetTotalDuration(Song song, List<Song> visited)
+Recursively loop through all songs in the given playlist (the Song object) and return the total DurationInSeconds of all the songs.
+
+private static int GetSongsByArtistCount(Song song, string artist, List<Song> visited)
+Recursively loop through all songs in the given playlist (the Song object) and return the total number of songs by the given artist.
+
+private static void InsertAfter(Song song, string afterTitle, Song newSong, List<Song> visited)
+Recursively loop through all songs in the given playlist (the Song object) to search the song with the given title afterTitle. The given song newSong should be inserted after the found song.
+If no song with title afterTitle exist, the playlist should remain unchanged.

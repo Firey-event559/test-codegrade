@@ -1,0 +1,26 @@
+Class Crossword has:
+
+Puzzle: a 2D char array property.
+It also has the following methods:
+
+constructor: takes a 2D char array and sets this to Puzzle.
+
+FillWord: takes two parameters:
+
+a ValueTuple of an int and a char: the int is the number of where to place the word, and the char the direction:
+h: horizontally (from left to right).
+v: vertically (from top to bottom).
+a string: this is the word to be filled in the crossword.
+Fill in the given word at the given number in the given direction, overwriting any character in the puzzle with those from the given word. Hint: to compare ints and chars, first convert them both to string (for example by using .ToString()).
+Also take into account the following:
+
+if the given number does not exist in the crossword, print "Invalid number".
+if the given direction is invalid (i.e. it is not h or v), print "Invalid direction".
+Note: if 1 and 2 are both the case, you should print both messages.
+if the given word does not fit in the crossword (i.e. it is too long), print "Word does not fit".
+PrintPuzzle: prints the crossword like this:
+
+APPLE
+####A
+34#5T
+#####

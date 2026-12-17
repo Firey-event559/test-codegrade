@@ -1,0 +1,35 @@
+This assignment is about drawing cards from a deck. A deck is a stack of cards. Cards have a suit (hearts, diamonds, spades and clubs) and a rank (2-10, jack, queen, king, ace).
+
+enum Suit
+In this assignment, a card’s rank (2, 3, …, Ace) determines which card is higher.
+If two cards have the same rank, then their suit decides which one is higher.
+
+Create an enum Suit with four members:
+
+Clubs
+Diamonds
+Hearts
+Spades
+Make it so that the suits are ordered from lowest to highest:
+Clubs < Diamonds < Hearts < Spades.
+
+class Card method CompareTo
+The CompareTo method determines which card is higher.
+It already compares cards by Rank. If the Ranks are equal, you must compare the cards by Suit.
+
+Complete the method by returning the result of comparing this.CardSuit with other.CardSuit.
+As with all CompareTo methods, return:
+
+-1 if this card is lower
+0 if they are equal
+1 if this card is higher
+class Deck
+Create private readonly field _cards, which is a Stack of type Card. Do not forget to initialize it.
+
+Methods:
+
+InitializeDeck: this method should create a new Card for each combination of Suit and Rank and add it to _cards. Inside the nested for-loop, at the indicated position, create a new Card using the suit and rank, and add it to _cards.
+Add: add the given card to _cards.
+Draw: this method has two overloads:
+no parameters: remove the top card from _cards and return it. If there are no cards left, return null instead.
+int parameter: remove the given amount of cards from the top of _cards and return them as a list. If there are not enough cards left, do not remove any cards and return null instead.

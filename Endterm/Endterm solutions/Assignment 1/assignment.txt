@@ -1,0 +1,48 @@
+In this assignment you'll create a complaint management system. Complaints have different levels of priority.
+
+class Complaint
+This class is already complete, but notice that is has a Priority level and a Message.
+
+enum Priority
+Create enum Priority with the following members which are the priority levels:
+
+Low: 1
+Medium: 2
+High: 3
+Critical: 4
+class ComplaintManager
+First create the following fields:
+
+_complaints: a private static readonly queue of type Complaint.
+_complaintHistory: a private static readonly stack of type Complaint.
+Do not forget to initialize these fields.
+
+Finish the following methods.
+
+Method Add
+Do the following with the given complaint:
+
+if the priority level is High or more, Handle it. (See method Handle below.)
+otherwise add it to the queue of _complaints.
+Method PrintAll
+First print the amount of Complaints in _complaints, then print all of them (hint: use Complaints ToString method).
+
+For example:
+
+3 complaints:
+ - There is garbage (Priority: Low)
+ - There is a smell (Priority: Low)
+ - I don't like my neighbor (Priority: Low)
+Method HandleNext
+If there are any Complaints in the queue, remove the next one from the queue and Handle it.
+
+Otherwise print "None".
+
+Method Handle
+The given complaint's message is already printed. Also add the complaint to the history stack.
+
+Method Undo
+If there are any complaints in the history stack, remove it and add it to the complaint queue, then print its message like so:
+"Undo complaint: {complaint.Message}"
+
+Otherwise print "Nothing to undo".

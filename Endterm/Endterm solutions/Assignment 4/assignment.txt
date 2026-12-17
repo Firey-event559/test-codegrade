@@ -1,0 +1,21 @@
+This assignment models research papers and their citation/reference graph. For example:
+
+    Paper A
+    ├─ Paper B
+    │  ├─ Paper D
+    │  │  └─ Paper E
+    │  └─ Paper C
+    └─ Paper F
+You will complete two recursive methods that traverse and analyze this reference graph.
+
+Overview
+A ResearchPaper class has been provided. A ResearchPaper has a Name and References, which is a List<ResearchPaper>. References can be empty but it will never be null.
+
+Assignment
+Complete the following methods in ResearchPaperUtils.cs. You must use recursion in each method and the recursive call(s) must occur within that method. Other solutions will not be awarded any points.
+
+Search
+Given a ResearchPaper and a name, check whether any paper in the References graph has the specified name. Return true if a referenced paper’s Name matches the given name; otherwise return false. The given ResearchPaper's name should be included in the search. Assume the graph is acyclic (there are no reference papers that eventually reference themselves).
+
+DeepCountReferences
+Return the total count of ResearchPapers that are reachable through the Reference graph (excluding the root paper itself). Assume the graph is acyclic (there are no reference papers that eventually reference themselves).

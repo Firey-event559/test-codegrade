@@ -1,0 +1,40 @@
+In this assignment we have Students with a StudentManager, and Courses with a CourseManager.
+
+Overview
+Classes Student and Course have already been finished. Classes StudentManager and CourseManager both have a list for containing students and courses, respectively, as well as a method for adding objects to these lists. Both classes have methods that you need to finish for this assignment.
+
+class StudentManager
+Method FilterStudents
+In the method signature, replace type object with a type that is a function that takes a Student object and returns a bool.
+
+In the method body, call the given function with each student in Students, and return a list of all students for which the function returns true.
+
+Method ForEachStudent
+In the method signature, replace type object with a type that is a function that takes a Student object and returns nothing.
+
+In the method body, call the given function with each student in Students.
+
+Method HasCompletedCourse
+In the method signature, replace type object with a type that is a function that takes a string and returns a bool.
+
+This method should find the student with the given studentName. Then it should return a function that, when given a course code, returns whether the student has completed the course.
+If no student with that name exists, the returned function should always return False.
+
+class CourseManager
+Method GetOverlappingCourseCodes
+Return a list of all course codes that overlap between field Courses and the given otherCourses, sorted alphabetically.
+
+Method OrderCoursesByCreditsAndCapacity
+Return a list of all courses, ordered first by their Credits in ascending order, then by their Capacity in descending order.
+
+Method PrintCourses
+Group the Courses by their Credits, and print them, from least amount of credits to most.
+For example, if we have two courses with 3 credits and two with 4 credits, the output could look like this:
+
+Courses with 3 credits:
+  CHEM101 - Chemistry Basics (3 ECTS, Capacity 20) // Hint: use ToString
+  HIST110 - World History (3 ECTS, Capacity 50)
+
+Courses with 4 credits:
+  PHYS201 - Physics II (4 ECTS, Capacity 25)
+  BIO202 - Biology Advanced (4 ECTS, Capacity 15)

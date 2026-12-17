@@ -1,0 +1,31 @@
+t's make a DataStore class with a jagged int array.
+
+Properties
+Data: this private read-only property should be of type jagged int array.
+Rows: this read-only property should return the number of rows in Data.
+Methods:
+Constructor
+The constructor should take a jagged int array and set it to Data.
+
+Note: you may assume the given jagged array is not null.
+
+Print
+Prints the Data. For example, if Data contains the following jagged array:
+
+{
+    { 1, 2, 3 },
+    { 4, 5, 6 }
+}
+then the method should print:
+
+1 2 3 
+4 5 6 
+GetAverage
+Should return the average value of the ints in Data.
+Note that it should return an int, so the returned value is always rounded down.
+
+Normalize
+Each value in Data should be decreased by the average value.
+
+GetMin and GetMax
+These methods should return the minimum and maximum value, respectively.
